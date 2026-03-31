@@ -1,0 +1,102 @@
+# ──────────────────────────────────────────────────────────────
+#  SmartGraph — .gitignore
+# ──────────────────────────────────────────────────────────────
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Environnements virtuels ───────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# ── Jupyter Notebook ──────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ── Fichiers lourds — DataLake ────────────────────────────────
+# Images satellite Sentinel-2
+datalake/raw/sentinel_images/
+datalake/raw/sentinel_images/**/*.jpg
+datalake/raw/sentinel_images/**/*.png
+datalake/processed/sentinel_images/
+
+# Datasets CSV bruts (trop lourds)
+datalake/raw/*.csv
+datalake/raw/**/*.csv
+
+# Données traitées (régénérables via le notebook)
+datalake/processed/*.csv
+datalake/metadata/
+
+# ── Embeddings (fichiers .pkl lourds) ─────────────────────────
+graphe/*.pkl
+graphe/embeddings_*.pkl
+*.pkl
+
+# ── Fichiers temporaires Streamlit / PyVis ────────────────────
+graphe/graphe_temp.html
+.streamlit/
+**/.streamlit/
+
+# ── Credentials Neo4j ─────────────────────────────────────────
+.env.local
+config.ini
+secrets.toml
+.streamlit/secrets.toml
+
+# ── OS ────────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Divers ────────────────────────────────────────────────────
+*.bak
+*.swp
+*.tmp

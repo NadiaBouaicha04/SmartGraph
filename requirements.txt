@@ -1,0 +1,43 @@
+# ──────────────────────────────────────────────────────────────
+#  SmartGraph — Requirements
+#  Installer avec : pip install -r requirements.txt
+#  Python 3.12 recommandé (conda env : smartgraph)
+# ──────────────────────────────────────────────────────────────
+
+# Interface web
+streamlit>=1.32.0
+
+# Base de données graphe
+neo4j>=5.18.0
+
+# NLP & Embeddings
+sentence-transformers>=2.7.0
+
+# Traduction automatique
+deep-translator>=1.11.4
+
+# Visualisation de graphe
+pyvis>=0.3.2
+
+# Traitement d'images
+Pillow>=10.3.0
+
+# Data Engineering
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Datasets HuggingFace
+datasets>=2.19.0
+huggingface-hub>=0.23.0
+
+# Ontologies RDF/SPARQL
+rdflib>=7.0.0
+
+# Utilitaires
+tqdm>=4.66.0
+pickle5>=0.0.12 ; python_version < "3.8"
+
+# ──────────────────────────────────────────────────────────────
+#  Neo4j Desktop doit être lancé séparément (non pip-installable)
+#  Téléchargement : https://neo4j.com/download/
+# ──────────────────────────────────────────────────────────────
